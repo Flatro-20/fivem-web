@@ -190,7 +190,8 @@ class FiveMPlatformTester:
             "POST",
             "scripts",
             200,
-            data=form_data
+            data=form_data,
+            files={}  # Empty files dict to trigger form data
         )
         
         if success:
