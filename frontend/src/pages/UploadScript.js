@@ -153,13 +153,13 @@ const UploadScript = ({ user }) => {
           {/* Category */}
           <div>
             <Label htmlFor="category" className="text-white text-lg">Kategoria</Label>
-            <Select value={formData.category} onValueChange={(val) => setFormData({ ...formData, category: val })} required>
+            <Select value={formData.category} onValueChange={(val) => setFormData({ ...formData, category: val })}>
               <SelectTrigger className="bg-zinc-900 border-zinc-800 text-white mt-2" data-testid="category-select">
                 <SelectValue placeholder="Select category" />
               </SelectTrigger>
-              <SelectContent className="bg-zinc-900 border-zinc-800">
+              <SelectContent className="bg-zinc-900 border-zinc-800 text-white">
                 {categories.map(cat => (
-                  <SelectItem key={cat} value={cat}>{cat}</SelectItem>
+                  <SelectItem key={cat} value={cat} className="text-white">{cat}</SelectItem>
                 ))}
               </SelectContent>
             </Select>
