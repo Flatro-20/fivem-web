@@ -17,7 +17,7 @@ const Home = ({ user, setUser }) => {
   const navigate = useNavigate();
   const [scripts, setScripts] = useState([]);
   const [categories, setCategories] = useState([]);
-  const [selectedCategory, setSelectedCategory] = useState("");
+  const [selectedCategory, setSelectedCategory] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedScript, setSelectedScript] = useState(null);
   const [showVerification, setShowVerification] = useState(false);
