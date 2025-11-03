@@ -62,6 +62,13 @@ const UploadScript = ({ user }) => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    
+    // Validate category
+    if (!formData.category) {
+      toast.error("Please select a category");
+      return;
+    }
+    
     setLoading(true);
 
     try {
