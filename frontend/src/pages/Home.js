@@ -24,6 +24,8 @@ const Home = ({ user, setUser }) => {
   const [discordChecked, setDiscordChecked] = useState(false);
   const [youtubeChecked, setYoutubeChecked] = useState(false);
   const [scriptToDownload, setScriptToDownload] = useState(null);
+  const [showInstallModal, setShowInstallModal] = useState(false);
+  const [downloadData, setDownloadData] = useState(null);
 
   useEffect(() => {
     fetchScripts();
