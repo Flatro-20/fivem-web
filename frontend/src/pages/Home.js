@@ -33,7 +33,7 @@ const Home = ({ user, setUser }) => {
   const fetchScripts = async () => {
     try {
       const params = {};
-      if (selectedCategory) params.category = selectedCategory;
+      if (selectedCategory && selectedCategory !== "all") params.category = selectedCategory;
       if (searchQuery) params.search = searchQuery;
       const res = await axios.get(`${API}/scripts`, { params });
       setScripts(res.data);
